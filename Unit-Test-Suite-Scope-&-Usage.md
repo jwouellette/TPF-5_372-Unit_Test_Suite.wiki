@@ -1,5 +1,5 @@
 ## Scope
-The Unit Test Suite (UTS) represents the modeling and information exchange requirements for "workhorse" US bridge designs, that is, typical/common road network bridges of concrete, steel, and composite concrete/steel construction types. While not exhaustive of all the possible bridge configurations, the UTS should provide enough variety to cover most, if not all, possible permutations of bridge elements and overall bridge designs.
+The Unit Test Suite (UTS) represents the modeling and information exchange requirements for "workhorse" US bridge designs, that is, typical/common road network bridges of concrete, steel, and composite concrete/steel construction types. While not exhaustive of all the possible bridge configurations, the UTS should provide enough variety to cover most possible permutations of bridge elements and overall bridge designs.
 
 The UTS provides a common basis to validate the capabilities of software to correctly model, map data, export, import, and display data, based on the information requirements of the AASHTO publication [_"Information Delivery Manual (IDM) for the Design to Construction Data Exchange for Highway Bridges, 1st Edition"_](https://store.transportation.org/Item/CollectionDetail?ID=241).
 
